@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in form</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-pink-200 via-pink-500 to-red-600">
+
+  <!-- this here is where the system processes kung saan pupunta para mag log in, ang "#" jan is ang link ng server -->
+   <form action="#">
+     
+        <!-- tahp -->
+         <div class="relative w-full">
+    <div class="flex items-center justify-center min-h-screen">
+            
+          <div class="flex flex-col items-center space-y-4 w-full md:w-3/4 lg:w-1/2">
+            
+      <!-- boxing ring ni torre -->
+      <div class="bg-green-200 p-8 rounded-2xl shadow-lg w-full max-w-md">
+
+        <div class="flex flex-col items-center space-y-4">
+
+          <h1 class="text-2xl font-bold flex flex-col justify-center">Log in</h1>
+
+         
+            <!-- imeyl -->
+    <div class="relative w-full max-w-xs">
+        <input type="email" id="email" placeholder=" " 
+            class="w-full px-4 py-3 border rounded-md 
+            hover:bg-pink-300 hover:scale-105 
+            transition-all duration-300 
+            focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 peer">
+        <label for="email"
+            class="absolute text-sm text-gray-500 duration-300 transform 
+            top-0 left-0 -translate-y-4 scale-75 
+            origin-[0] bg-transparent px-2 
+            peer-placeholder-shown:scale-100 peer-placeholder-shown:top-7 peer-placeholder-shown:left-4 
+            peer-focus:top-0 peer-focus:-translate-y-5 peer-focus:scale-85 peer-focus:left-0">Enter your email</label>
+    </div>
+            <!-- paswurd -->
+    <div class="relative w-full max-w-xs">
+        <input type="password" id="password" placeholder=" " 
+            class="w-full px-4 py-3 border rounded-md hover:bg-pink-300 hover:scale-105
+             transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-green-500 
+             focus:border-green-500 peer">
+        <label for="password" 
+            class="absolute text-sm text-gray-500 duration-300 transform 
+            top-0 left-0 -translate-y-4 scale-75 
+            origin-[0] bg-transparent px-2 
+            peer-placeholder-shown:scale-100 peer-placeholder-shown:top-7 peer-placeholder-shown:left-4 
+            peer-focus:top-0 peer-focus:-translate-y-5 peer-focus:scale-85 peer-focus:left-0">Enter your password</label>
+    </div>
+            
+        <!-- porget paswurd -->
+        <div class="flex flex-col items-center w-full text-right">
+  <a href=" " class="text-sm text-green-600 hover:underline hover:text-pink-700">
+    Forgot Password?
+  </a>
+  </div>
+
+        <!-- sign up ng beshi -->
+        <button 
+  class="bg-green-600 text-white font-semibold py-3 px-6 rounded-md 
+        hover:bg-pink-700 hover:scale-105 
+        transition-all duration-300 focus:outline-none 
+        focus:ring-2 focus:ring-green-500 w-full max-w-xs">
+  Sign Up
+</button> 
+
+
+        <!-- create account -->
+<a href="Registration.html"
+   class="bg-green-600 text-white font-semibold py-3 px-6 rounded-md 
+          hover:bg-pink-700 hover:scale-105 
+          transition-all duration-300 focus:outline-none 
+          focus:ring-2 focus:ring-green-500 w-full max-w-xs block text-center">
+   Create Account
+</a>
+
+ <!-- info -->
+<div class="flex justify-center space-x-6 mt-4 text-sm">
+
+  <a href="index.html" class="text-green-600 hover:underline hover:text-pink-700">Home</a>
+  <a href="about.html" class="text-green-600 hover:underline hover:text-pink-700">About</a>
+  <a href="contacts.html" class="text-green-600 hover:underline hover:text-pink-700">Contacts</a>
+
+  
+      </div>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </form>
+</body>
+</html>
